@@ -1,0 +1,22 @@
+# Dependencias pesadas
+core/vendor/
+core/node_modules/
+
+# Almacenamiento y logs
+core/storage/*.log
+core/storage/framework/cache/
+core/storage/framework/sessions/
+core/storage/framework/views/
+core/storage/logs/
+
+# Archivos de entorno (sensibles)
+core/.env
+.env
+
+# Comprimidos y bases de datos
+*.zip
+*.sql
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

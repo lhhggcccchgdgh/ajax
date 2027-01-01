@@ -49,7 +49,7 @@ CREATE TABLE `admins` (
 --
 
 INSERT INTO `admins` (`id`, `role_id`, `admin_number`, `name`, `email`, `username`, `email_verified_at`, `image`, `password`, `remember_token`, `created_at`, `updated_at`, `secondary_password`, `is_secondary_auth_enabled`) VALUES
-(1, 0, NULL, 'https://t.me/webdeveloper_sun', 'admin@gmail.com', 'admin', NULL, '69ac028b220dc1772880523.jpg', '$2y$12$stvyk2oQXQkUBDyO/emJqens1Vf1345NBOm32UDHYBUJFcwVxXUd.', 'aWdL0XMSD8LDFP11Vr1t1wWE93vx34wkSUSqxhQO4TzB8lh2ydUi3LNcE45g', NULL, '2026-03-07 15:48:43', NULL, 0);
+(1, 0, NULL, 'https://t.me/BitaiTrade', 'admin@gmail.com', 'admin', NULL, '69ac028b220dc1772880523.jpg', '$2y$12$stvyk2oQXQkUBDyO/emJqens1Vf1345NBOm32UDHYBUJFcwVxXUd.', 'aWdL0XMSD8LDFP11Vr1t1wWE93vx34wkSUSqxhQO4TzB8lh2ydUi3LNcE45g', NULL, '2026-03-07 15:48:43', NULL, 0);
 
 -- --------------------------------------------------------
 

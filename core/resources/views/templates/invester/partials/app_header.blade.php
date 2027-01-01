@@ -119,7 +119,7 @@ body {
         </div>
         
         <div class="action-group">
-            <a href="https://t.me/webdeveloper_sun" class="icon-link telegram" target="_blank">
+            <a href="https://t.me/BitaiTrade" class="icon-link telegram" target="_blank">
                 <i class="fa-brands fa-telegram"></i>
             </a>
             <a href="{{ route('user.app.download') }}" class="download-btn">

@@ -19,7 +19,7 @@ COPY --from=composer:latest /usr/bin/composer /usr/bin/composer
 WORKDIR /app
 COPY . /app
 
-RUN cd core && php artisan config:clear && php artisan cache:clear && php artisan route:clear && php artisan view:clear
+RUN rm -f core/bootstrap/cache/config.php core/bootstrap/cache/routes-v7.php && rm -rf core/storage/framework/views/*
 
 EXPOSE 8080
 

@@ -46,6 +46,11 @@ $app = Application::configure(basePath: dirname(__DIR__))
         }
     )
     ->withMiddleware(function (Middleware $middleware) {
+$middleware->trustProxies(at: '*');
+
+if (app()->environment('production')) {
+    \Illuminate\Support\Facades\URL::forceScheme('https');
+}
         $middleware->group('web', [
             \Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse::class,
             \Illuminate\Session\Middleware\StartSession::class,
